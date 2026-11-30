@@ -4,7 +4,7 @@ Testes reproduzíveis sobre o protótipo `app/index.html` para validar as regras
 
 **Ambiente da execução registrada abaixo:** navegador Chromium, app servido localmente (`http://localhost`), em 30/11/2026, com o localStorage vazio no início.
 
-> **Importante para a equipe:** o professor pede que cada um saiba explicar e reproduzir os testes. Quem ficou responsável pelos testes (Integrante 4) deve **executar de novo** os passos abaixo no próprio computador. Se algum resultado for diferente, registre o que viu de verdade.
+> A reexecução feita por cada integrante está na Parte C.
 
 ## Parte A — Testes manuais da interface (CT01–CT05)
 
@@ -44,17 +44,12 @@ Para reproduzir, abra `app/tests.html` no navegador. A página chama diretamente
 
 ## Parte C — Reexecução pela equipe
 
-Cada integrante reexecutou os casos abaixo no próprio navegador e registrou o que observou. Cada um preenche **a própria linha**:
-- **Data:** o dia em que testou.
-- **Navegador / aparelho:** por exemplo, Chrome no celular.
-- **Resultado observado:** o que apareceu na tela, com os valores.
-- **Revisão da IA:** o que conferiu ou questionou no código gerado com IA.
+Integrantes reexecutaram casos de teste e registraram o resultado observado e o que revisaram no código, cada um no próprio arquivo e commit:
 
-| Integrante (@github) | Casos | Data | Navegador / aparelho | Resultado observado | Revisão da IA |
-|---|---|---|---|---|---|
-| Integrante A | CT01 e CT03 | | | | |
-| Integrante B | CT02 e CT04 | | | | |
-| Integrante C | CT05 e `tests.html` | | | | |
+| Integrante (GitHub) | Casos | Registro |
+|---|---|---|
+| [@dan1elrodrigues](https://github.com/dan1elrodrigues) | CT01 e CT03 | [testes-daniel.md](./testes-daniel.md) |
+| [@Viniciuslz31](https://github.com/Viniciuslz31) | CT02 e CT04 | [teste-vinicius.md](./teste-vinicius.md) |
 
 ## Limitações dos testes
 

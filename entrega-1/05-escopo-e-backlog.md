@@ -20,11 +20,8 @@ O que entra na v0.1 e o que fica fora desta entrega. O escopo pode mudar nas pr�
 
 ## 6. Tarefas e responsáveis
 
-> Substituam "Integrante 1–4" pelos nomes e usuários do GitHub de cada pessoa.
-
-| Integrante | Tarefa / responsabilidade | Artefatos no repositório |
+| Integrante (GitHub) | Tarefa / responsabilidade | Artefatos no repositório |
 |---|---|---|
-| Integrante 1 | Levantamento do problema, usuário, requisitos e regras de negócio (conexão MINTE: múltiplas inteligências espacial, interpessoal e lógico-matemática). | `entrega-1/README.md`, `02-requisitos.md`, `03-regras-de-negocio.md` |
-| Integrante 2 | Escrita dos critérios de aceitação, escopo e interface HTML/CSS da v0.1 (foco em micro-hubs e "curb booking"). | `entrega-1/04-criterios-de-aceitacao.md`, `05-escopo-e-backlog.md`, `app/index.html`, `app/styles.css` |
-| Integrante 3 | Implementação da lógica de cálculo tarifário (RN01–RN04) e bloqueio de conflito (RN05). | `app/regras.js`, `app/script.js` (localStorage) |
-| Integrante 4 | Execução dos testes reproduzíveis, proposta da v0.2 (permissões digitais, sensores, roteirização e QR para autorização) e publicação. | `app/tests.html`, `app/tests.js`, `entrega-2/README.md`, `02-registro-de-testes.md`, `03-proposta-v02.md` |
+| @ppff-pixel | Integração do projeto: documentação das entregas 1 e 2, protótipo v0.1 e publicação. | `entrega-1/`, `entrega-2/README.md`, `02-registro-de-testes.md`, `03-proposta-v02.md`, `app/` |
+| @dan1elrodrigues | Reexecução dos testes CT01 e CT03 e revisão da RN01/RN03 no código. | `entrega-2/testes-daniel.md` |
+| @Viniciuslz31 | Reexecução dos testes CT02 e CT04 e revisão da RN02 no código. | `entrega-2/teste-vinicius.md` |

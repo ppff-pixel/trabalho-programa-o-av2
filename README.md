@@ -71,9 +71,8 @@ A entrega é identificada pela tag **`v0.1`**. Quando houver uma v0.2, crie uma 
 
 ## Equipe
 
-| Integrante | GitHub | Responsabilidade |
+| Integrante (GitHub) | Contribuição | Registro |
 |---|---|---|
-| Integrante 1 | @… | Problema, usuário, requisitos e regras |
-| Integrante 2 | @… | Critérios de aceitação, escopo e interface |
-| Integrante 3 | @… | Lógica de cálculo (RN01–RN04) e conflito (RN05) |
-| Integrante 4 | @… | Testes, proposta v0.2 e publicação |
+| [@ppff-pixel](https://github.com/ppff-pixel) | Integração do projeto: documentação das entregas 1 e 2, app v0.1 e publicação | commit "projeto final" |
+| [@dan1elrodrigues](https://github.com/dan1elrodrigues) | Reexecução dos testes CT01 e CT03 e revisão da RN01/RN03 | [entrega-2/testes-daniel.md](./entrega-2/testes-daniel.md) |
+| [@Viniciuslz31](https://github.com/Viniciuslz31) | Reexecução dos testes CT02 e CT04 e revisão da RN02 | [entrega-2/teste-vinicius.md](./entrega-2/teste-vinicius.md) |

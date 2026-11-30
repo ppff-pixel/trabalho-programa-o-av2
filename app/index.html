@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curb Inteligente — Carga/Descarga Sem Caos</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <p class="selo">Protótipo v0.1 · valores fictícios</p>
+      <h1>Curb Inteligente</h1>
+      <p class="subtitulo">Agendamento de janelas de carga/descarga e micro-hubs, com regras digitais de meio-fio.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="regras-resumo" aria-label="Regras de tarifa">
+      <ul>
+        <li><strong>Tarifa por hora:</strong> Micro-Hub R$ 20,00 · E-commerce R$ 30,00 · Carga/Descarga Direta R$ 40,00</li>
+        <li><strong>Horário crítico:</strong> +20% sobre a base para início a partir das 18:00</li>
+        <li><strong>Recursos (taxa única):</strong> QR R$ 5,00 · Carrinho/Apoio R$ 10,00</li>
+        <li><strong>Pacto Comércio / Fiscalização:</strong> 10% de desconto sobre o subtotal</li>
+      </ul>
+    </section>
+
+    <div class="grade">
+      <!-- Formulário de agendamento (RF01, RF02) -->
+      <section class="cartao" aria-labelledby="titulo-form">
+        <h2 id="titulo-form">Nova janela</h2>
+        <form id="form-janela" novalidate>
+          <div class="campo">
+            <label for="responsavel">Responsável / Operador</label>
+            <input type="text" id="responsavel" name="responsavel" autocomplete="name" placeholder="Ex.: Carlos Silva">
+          </div>
+
+          <div class="campo">
+            <label for="ponto">Ponto / micro-hub</label>
+            <select id="ponto" name="ponto">
+              <!-- opções preenchidas pelo script.js a partir de CurbRegras.PONTOS -->
+            </select>
+          </div>
+
+          <div class="linha">
+            <div class="campo">
+              <label for="data">Data</label>
+              <input type="date" id="data" name="data">
+            </div>
+            <div class="campo">
+              <label for="inicio">Início</label>
+              <input type="time" id="inicio" name="inicio" value="08:00" step="60">
+            </div>
+            <div class="campo">
+              <label for="duracao">Duração</label>
+              <select id="duracao" name="duracao">
+                <option value="1">1 hora</option>
+                <option value="2">2 horas</option>
+                <option value="3">3 horas</option>
+                <option value="4">4 horas</option>
+                <option value="5">5 horas</option>
+                <option value="6">6 horas</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="campo">
+            <legend>Recursos (taxa única por reserva)</legend>
+            <div id="lista-recursos" class="opcoes">
+              <!-- checkboxes preenchidos pelo script.js -->
+            </div>
+          </fieldset>
+
+          <fieldset class="campo">
+            <legend>Categoria</legend>
+            <div id="lista-categorias" class="opcoes">
+              <!-- radios preenchidos pelo script.js -->
+            </div>
+          </fieldset>
+
+          <!-- Mensagens de validação e confirmação, lidas por leitores de tela -->
+          <div id="mensagens" class="mensagens" aria-live="polite" role="status"></div>
+
+          <button type="submit" class="botao-principal">Confirmar Janela</button>
+        </form>
+      </section>
+
+      <!-- Resumo em tempo real (RF03) -->
+      <section class="cartao" aria-labelledby="titulo-resumo">
+        <h2 id="titulo-resumo">Resumo operacional e tarifário</h2>
+        <div id="resumo">
+          <p class="vazio">Preencha o formulário para ver o cálculo.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- Janelas confirmadas (RF05) -->
+    <section class="cartao" aria-labelledby="titulo-tabela">
+      <h2 id="titulo-tabela">Janelas confirmadas</h2>
+      <p class="nota">Salvas neste navegador (localStorage). Cancelar uma janela libera o horário.</p>
+      <div class="tabela-rolagem">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Responsável</th>
+              <th scope="col">Ponto</th>
+              <th scope="col">Data</th>
+              <th scope="col">Horário</th>
+              <th scope="col">Recursos</th>
+              <th scope="col">Categoria</th>
+              <th scope="col" class="numero">Total</th>
+              <th scope="col"><span class="visualmente-oculto">Ações</span></th>
+            </tr>
+          </thead>
+          <tbody id="corpo-tabela"></tbody>
+        </table>
+      </div>
+      <p id="tabela-vazia" class="vazio">Nenhuma janela confirmada ainda.</p>
+    </section>
+  </main>
+
+  <footer class="rodape container">
+    <p>Curb Inteligente v0.1 · protótipo educacional, sem pagamento real · <a href="./tests.html">Testes automáticos</a></p>
+  </footer>
+
+  <!-- Ordem importa: primeiro as regras, depois a interface que as usa -->
+  <script src="./regras.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

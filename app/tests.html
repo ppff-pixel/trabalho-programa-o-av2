@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testes — Curb Inteligente v0.1</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; padding: 24px 16px; color: #1f2328; background: #f6f4f1; }
+    main { max-width: 1100px; margin: 0 auto; }
+    h1 { margin-top: 0; }
+    .placar { font-size: 1.2rem; font-weight: 700; padding: 12px 16px; border-radius: 8px; }
+    .placar.ok { background: #edfaef; color: #116329; }
+    .placar.falha { background: #fef3f2; color: #b42318; }
+    .tabela-rolagem { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e5e1da; vertical-align: top; font-size: 0.92rem; }
+    th { background: #9a3412; color: #fff; }
+    td code { white-space: pre-wrap; word-break: break-word; }
+    .aprovado { color: #116329; font-weight: 700; }
+    .reprovado { color: #b42318; font-weight: 700; }
+    a { color: #9a3412; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Testes automáticos — Curb Inteligente v0.1</h1>
+    <p>Estes testes chamam diretamente as funções de <code>regras.js</code> (as mesmas usadas pelo app), sem acessar a interface. <a href="./index.html">Voltar ao app</a></p>
+    <p id="placar" class="placar" aria-live="polite">Executando…</p>
+    <div class="tabela-rolagem">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Resultado</th>
+            <th scope="col">Caso</th>
+            <th scope="col">Descrição</th>
+            <th scope="col">Esperado</th>
+            <th scope="col">Observado</th>
+          </tr>
+        </thead>
+        <tbody id="resultados"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Reutiliza as regras do app (não há cópia da implementação) -->
+  <script src="./regras.js"></script>
+  <script src="./tests.js"></script>
+</body>
+</html>
